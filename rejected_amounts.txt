@@ -1,0 +1,3 @@
+Line 3: invalid - could not convert string to float: 'invalid'
+Line 4: -300 - Amount must be greater than zero
+Line 5: 0 - Amount must be greater than zero
